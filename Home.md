@@ -1,5 +1,3 @@
-# Backend TM Tusk
-
 ## Introduction
 
 Welcome to the **Backend TM Tusk** project Wiki! This project is a Task Management System built using **Golang** for the backend, designed to provide a comprehensive API for managing users and tasks. The application follows the **Model-View-Controller (MVC)** architecture pattern, promoting a clear separation of concerns and enhancing maintainability and scalability.
