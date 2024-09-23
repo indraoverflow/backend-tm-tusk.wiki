@@ -4,8 +4,6 @@ This project is a **Task Management System** built using **Flutter** for the fro
 
 ## Project Structure
 
-![flowchart](https://github.com/user-attachments/assets/02d0aff8-4a31-4ba7-ad4f-bc0aa273db44)
-
 ### File Structure
 
 - **`main.go`**: The entry point of the Golang application.
@@ -19,7 +17,7 @@ This project is a **Task Management System** built using **Flutter** for the fro
 
 The following diagram illustrates the interaction between different components of the project:
 
-![Architecture Diagram](link_to_diagram_image)
+![flowchart](https://github.com/user-attachments/assets/02d0aff8-4a31-4ba7-ad4f-bc0aa273db44)
 
 ### Workflow Explanation
 
