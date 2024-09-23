@@ -76,19 +76,78 @@ The following diagram illustrates the relationship between the `User` and `Task`
 
 ## API Endpoints
 
-### User Endpoints
-- **`GET /users`**: Retrieve a list of all users.
-- **`POST /users`**: Create a new user.
-- **`GET /users/:id`**: Retrieve details of a specific user by ID.
-- **`PUT /users/:id`**: Update details of a specific user.
-- **`DELETE /users/:id`**: Delete a user and all their associated tasks.
+### Tasks Endpoints
+1. **Add New Task**
+   - **Method:** `POST`
+   - **URL:** `/tasks`
+   - **Description:** Create a new task.
 
-### Task Endpoints
-- **`GET /tasks`**: Retrieve a list of all tasks.
-- **`POST /tasks`**: Create a new task.
-- **`GET /tasks/:id`**: Retrieve details of a specific task by ID.
-- **`PUT /tasks/:id`**: Update details of a specific task.
-- **`DELETE /tasks/:id`**: Delete a task.
+2. **Delete Task by ID**
+   - **Method:** `DELETE`
+   - **URL:** `/tasks/{id}`
+   - **Description:** Delete a specific task by ID.
+
+3. **Get Task Statistics**
+   - **Method:** `GET`
+   - **URL:** `/tasks/stat/{id}`
+   - **Description:** Get statistics for a specific task.
+
+4. **Tasks for Review**
+   - **Method:** `GET`
+   - **URL:** `/tasks/review/{order}`
+   - **Description:** Get tasks that need review, ordered by a specified parameter.
+
+5. **Task Progress**
+   - **Method:** `GET`
+   - **URL:** `/tasks/progress/{id}`
+   - **Description:** Get progress details for a task.
+
+6. **Tasks by User & Status**
+   - **Method:** `GET`
+   - **URL:** `/tasks/user/{userId}/{status}`
+   - **Description:** Get tasks by user ID and status.
+
+7. **Approve Task**
+   - **Method:** `PATCH`
+   - **URL:** `/tasks/{id}/approve`
+   - **Description:** Approve a task by updating the approved date.
+
+8. **Submit Task**
+   - **Method:** `PATCH`
+   - **URL:** `/tasks/{id}/submit`
+   - **Description:** Submit a task with submission date and attachments.
+
+9. **Reject Task**
+   - **Method:** `PATCH`
+   - **URL:** `/tasks/{id}/reject`
+   - **Description:** Reject a task with a reason and rejected date.
+
+10. **Fix Task**
+    - **Method:** `PATCH`
+    - **URL:** `/tasks/{id}/fix`
+    - **Description:** Update task revision.
+
+### User Endpoints
+1. **Add User**
+   - **Method:** `POST`
+   - **URL:** `/users`
+   - **Description:** Add a new user.
+
+2. **Delete User by ID**
+   - **Method:** `DELETE`
+   - **URL:** `/users/{id}`
+   - **Description:** Delete a user by ID.
+
+3. **Get Employee Users**
+   - **Method:** `GET`
+   - **URL:** `/users/Employee`
+   - **Description:** Get all users with the employee role.
+
+4. **User Login**
+   - **Method:** `POST`
+   - **URL:** `/users/login`
+   - **Description:** Authenticate a user with email and password.
+
 
 ## How to Use
 
