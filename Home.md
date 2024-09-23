@@ -64,10 +64,6 @@ The database consists of two primary models: `User` and `Task`. Below is a detai
 
 ## Relational Diagram
 
-The following diagram illustrates the relationship between the `User` and `Task` models:
-
-![Relational Diagram](link_to_diagram_image)
-
 - **User and Task Relationship:**
   - A single user can have multiple tasks, but each task is associated with only one user.
   - The relationship ensures that tasks are always linked to a valid user, maintaining data integrity.
